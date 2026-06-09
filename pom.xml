@@ -12,7 +12,7 @@
     <description>Java Command Line Client</description>
 
     <properties>
-        <version.logback>1.2.5</version.logback>
+        <version.logback>1.2.13</version.logback>
         <version.dnsjava>3.4.1</version.dnsjava>
         <version.jopt-simple>5.0.4</version.jopt-simple>
         <version.httpclient>4.5.13</version.httpclient>
