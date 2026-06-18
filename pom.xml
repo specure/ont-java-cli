@@ -16,7 +16,7 @@
         <version.dnsjava>3.4.1</version.dnsjava>
         <version.jopt-simple>5.0.4</version.jopt-simple>
         <version.httpclient>4.5.13</version.httpclient>
-        <version.json>20210307</version.json>
+        <version.json>20231013</version.json>
         <version.gson>2.8.7</version.gson>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
